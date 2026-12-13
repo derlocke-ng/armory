@@ -8,14 +8,14 @@ Armory is a distribution of [kiwi-framework](https://github.com/derlocke-ng/kiwi
 npm ci && npm run build        # assembles _site/ (the hub at the root, apps below, hub.json)
 npm test                       # unit tests: the site assembles, registry consistent, strings complete
 node test/e2e/hub.mjs          # Armory's own suite: one account for the whole suite
-node test/e2e/loadout.mjs && node test/e2e/devboard.mjs && node test/e2e/outpost.mjs && node test/e2e/tradingpost.mjs && node test/e2e/payload.mjs && node test/e2e/pong.mjs && node test/e2e/uplink.mjs && node test/e2e/calendar.mjs && node test/e2e/authenticator.mjs && node test/e2e/vault.mjs
+node test/e2e/loadout.mjs && node test/e2e/devboard.mjs && node test/e2e/outpost.mjs && node test/e2e/tradingpost.mjs && node test/e2e/payload.mjs && node test/e2e/pong.mjs && node test/e2e/uplink.mjs && node test/e2e/calendar.mjs && node test/e2e/authenticator.mjs && node test/e2e/vault.mjs && node test/e2e/quantum.mjs
 ```
 
-The ten app suites are the framework's, run against Armory's build under Armory's mount names. Run suites one after another. `npm run dev` serves the hub with hot reload.
+The eleven app suites are the framework's, run against Armory's build under Armory's mount names (`quantum.mjs` is the second secret and the post-quantum envelope, with Uplink and Loadout). Run suites one after another. `npm run dev` serves the hub with hot reload.
 
 ## Updating the framework
 
-Pin by commit, never by branch: `npm install git+https://github.com/derlocke-ng/kiwi-framework.git#<sha>`, then put the `git+https://…git#<sha>` form back into `package.json` and `package-lock.json` (npm rewrites it to `github:…`), `npm ci`, `npm run build`, `npm test`, the eleven suites, commit (`Pin kiwi-framework <version>; …`), push `main`. `.github/workflows/deploy.yml` builds and deploys GitHub Pages; `https://derlocke-ng.github.io/armory/hub.json` shows the deployed `framework` version. The container image (`ghcr.io/derlocke-ng/armory`, `.github/workflows/image.yml`) builds on the same push.
+Pin by commit, never by branch: `npm install git+https://github.com/derlocke-ng/kiwi-framework.git#<sha>`, then put the `git+https://…git#<sha>` form back into `package.json` and `package-lock.json` (npm rewrites it to `github:…`), `npm ci`, `npm run build`, `npm test`, the twelve suites, commit (`Pin kiwi-framework <version>; …`), push `main`. `.github/workflows/deploy.yml` builds and deploys GitHub Pages; `https://derlocke-ng.github.io/armory/hub.json` shows the deployed `framework` version. The container image (`ghcr.io/derlocke-ng/armory`, `.github/workflows/image.yml`) builds on the same push.
 
 ## What Armory is
 
