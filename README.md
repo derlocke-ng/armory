@@ -33,6 +33,10 @@ DevBoard is the first tool on a **space**: a named community (a NIP-72 definitio
 
 Armory is a public hub: public relays, open to change in the settings. A fork can be a **private hub** (relays inside its VPN, locked, pages that wait while the network is away) or a **semi-public** one (a chat on public relays beside the hub's own network, so its people talk to outsiders) by setting `relays`, `publicRelays` and `policy` in `distribution.js`; the framework's `docs/architecture.md`, *Hubs*, has the model.
 
+> [!NOTE]
+> Made with the help of AI (Anthropic's Claude, GitHub Copilot).
+> Mistakes can still happen: please [tell us](https://github.com/derlocke-ng/armory/issues).
+
 ## Layout
 
 ```
