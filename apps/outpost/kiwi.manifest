@@ -1,7 +1,7 @@
 # kiwi.manifest: this app's entry for the Kiwi Network web catalog
 NAME=outpost
 DESCRIPTION=Grow reports and grow diaries: entries with photos for the space, friends, a circle or only you, sealed before they leave the browser
-VERSION=0.3.0
+VERSION=0.3.1
 CATEGORY=App
 COMPONENTS=web
 FRAMEWORK=kiwi-framework

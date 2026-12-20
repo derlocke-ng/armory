@@ -16,8 +16,10 @@
 //            optionally owner (a hex pubkey; none: the space is Armory's, its
 //            key derived from Armory's id and its own), relays (the space's
 //            own network; none: the mount's), moderators, adult, langs,
-//            region, rules. Another hub serves the same space by naming its
-//            address (from hub.json) as owner + id.
+//            region, rules. Another hub serves the same space by naming the
+//            hub it comes from and its id: { id: 'outpost', hub: 'armory' }
+//            (kiwi-framework 0.34.3), never by copying the derived key as an
+//            owner: anyone can compute that key, so it moderates nothing.
 //   mounts   what the start page and the switcher show: an app mounted on a
 //            space. A mount may rename the app and change its icon; the id
 //            is this hub's route (<id>/) and the i18n key of its card text
@@ -49,8 +51,9 @@ export const DISTRIBUTION = {
   homepage: 'https://derlocke-ng.github.io/armory/',
   repo: 'https://github.com/derlocke-ng/armory',
   relays: ['wss://nos.lol', 'wss://relay.damus.io', 'wss://nostr.mom', 'wss://relay.primal.net'],
-  // Checked October 2026: the first two take any file (so encrypted photos), blossom.band takes
-  // photos only (the unencrypted fallback), primal did not answer a page.
+  // Checked October 2026: the first two take any file (so encrypted photos); blossom.band takes
+  // photos only, so it refuses the encrypted ones and an upload goes on to the next server (Armory
+  // never uploads a photo unencrypted); primal did not answer a page.
   media: ['https://nostr.download', 'https://blossom.yakihonne.com', 'https://blossom.band', 'https://blossom.primal.net'],
   publicRelays: [],
   // Where relay lists are published and found, so Armory's people reach people on hubs that share no
