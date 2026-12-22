@@ -64,6 +64,10 @@ export const DISTRIBUTION = {
   // Armory's moderators: they moderate every space below (Outpost, Trading Post, DevBoard): their report folds a
   // post for everyone, they mark posts 18+ or as an ad, and they see what people reported. derlocke-ng's account.
   moderators: ['npub1u8deaf2dp524mjkg42qulxry7ltjcma7s3rmrxqln5f5nwfhxezqee93gu'],
+  // whose likes and reports count, in every space here: people a moderator's device first saw posting in Outpost 60
+  // days ago, with three posts there, so new accounts made for it can neither like someone into selling nor mark or
+  // fold what others write (kiwi-framework's docs/protocol.md §12). The moderators see every report, and ban.
+  standing: { space: 'outpost', days: 60, posts: 3 },
   spaces: [
     {
       id: 'outpost',
