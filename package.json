@@ -18,7 +18,7 @@
     "probe": "node node_modules/kiwi-framework/scripts/blossom-probe.mjs"
   },
   "dependencies": {
-    "kiwi-framework": "git+https://github.com/derlocke-ng/kiwi-framework.git#b54e188d67d6557882bdb08c9746f91bc31f057b"
+    "kiwi-framework": "git+https://github.com/derlocke-ng/kiwi-framework.git#716fdd146204f124a2acb59e000a5d28d2ee9d1f"
   },
   "devDependencies": {
     "nostr-tools": "^2.25.2",
