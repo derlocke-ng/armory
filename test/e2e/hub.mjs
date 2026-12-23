@@ -24,7 +24,7 @@ await run(
     const syncLogs = (page) => page.logs.filter((l) => l.startsWith('[sync]')).slice(-30).join('\n');
     const dev = (name, options) => device(env, name, init, env.nostrUrl, options);
     const alias = `hub${Date.now().toString(36)}`;
-    const pass = 'a long enough password';
+    const pass = 'river candle orbit velvet';
 
     async function newBoard(page, title) {
       await startBoard(page, 'check');
